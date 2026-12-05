@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lemep.iesp.uerj.br/sitemap.xml
