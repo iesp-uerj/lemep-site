@@ -163,8 +163,16 @@ p { margin: 0 0 1em; }
   display: inline-block; padding: 13px 26px; border-radius: var(--r);
   font-weight: 600; font-size: 16px; cursor: pointer; border: 1px solid transparent;
 }
-.btn-primario { background: var(--gold); color: var(--teal-dk); }
-.btn-primario:hover { filter: brightness(1.06); color: var(--teal-dk); }
+.hero a.btn-primario {
+  background: #fff;
+  color: var(--teal);
+  border-color: #fff;
+}
+.hero a.btn-primario:hover {
+  background: #F5F3ED;
+  color: var(--teal-dk);
+  border-color: var(--gold);
+}
 .btn-fantasma { background: none; color: #fff; border-color: rgba(255,255,255,.55); }
 .btn-fantasma:hover { border-color: var(--gold); color: var(--gold); }
 
