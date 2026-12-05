@@ -38,4 +38,4 @@ jobs:
             ./ "$USER@$HOST:/"
 
       - name: Verificar
-        run: curl -fsS -o /dev/null -w '%{http_code}\n' https://lemep.net.br/
+        run: curl -fsS -o /dev/null -w '%{http_code}\n' https://lemep.iesp.uerj.br/

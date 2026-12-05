@@ -10,8 +10,8 @@ ainda não foram fornecidos aparecem no site como **pendências editoriais**
 - Visualizar: **https://feresjoao.github.io/lemep-site/**
 - Abrir local: descompacte o pacote e dê duplo clique em `index.html`
   (funciona 100% offline — fontes e logos são locais).
-- Publicação oficial futura: `lemep.net.br` (WordPress ou estático,
-  conforme decisão do laboratório). O protótipo está com `robots noindex`.
+- Publicação oficial: https://lemep.iesp.uerj.br, via GitHub Actions
+  (`lemep.net.br` redireciona para ele). O protótipo está com `robots noindex`.
 
 ## Estrutura
 
